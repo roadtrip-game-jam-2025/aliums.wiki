@@ -1,6 +1,21 @@
 # Face
 ### Blender
+Face and components are under "Face" collection in Character_Base.blend, like so:
+
+![image](https://github.com/user-attachments/assets/b5794e95-7729-4a57-bfab-736405f0ed78)
+
+We probably won't need to update the whole-ass face maybe ever, because to change expressions and features we can just update those materials.
+
 ### Godot
+Face components are in CharacterPieces > Faces
+
+Materials and textures are named as follows:
+
+![image](https://github.com/user-attachments/assets/2cbafc53-34bc-421a-8856-b054d8824e7e)
+
+Materials are set up with Transparency set to Alpha, and Albedo using the texture loaded in from the Textures folder above.
+
+Textures are 128 square, and are created in Blender or really any 2D software.
 
 ***
 
@@ -16,6 +31,8 @@ To export:
 2. Select mesh,  Export >  glTF 2.0 (.glb, .gltf), make sure under "Include" check Selected Objects under "Limit to:"
 
 ### Godot
+
+Hair components are in CharacterPieces > Hair
 
 To import:
 1. Import GLB, create new inherited scene called the same name with "_Positioned" after it
