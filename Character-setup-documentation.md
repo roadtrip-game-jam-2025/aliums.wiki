@@ -84,6 +84,7 @@ To set up the meshes separately, I checked "Enabled" under "Save to File" and sa
 
 ![image](https://github.com/user-attachments/assets/099738d0-d21c-4c54-9a96-4cf3b40b3dd5)
 
+**When done setting up mesh names, click “Reimport” at bottom!**
 
 ***
 
@@ -97,3 +98,31 @@ Make sure you drag them into the scene to test this out without having these bon
 
 ![image](https://github.com/user-attachments/assets/46a88bcf-6a9b-453e-82c9-782d5ee94da7)
 
+
+
+# Animation
+Animations are created using Mixamo and retargetted to work on the same skeleton, based on [this method](https://www.youtube.com/watch?app=desktop&v=oA3N9o6O_vk&t=0s)
+
+You need the Rokoko plugin/add-on to retarget like this.
+
+Notes I took from this video:
+* Export from Mixamo FBX 30 frames per second, no skinning
+* On import, check Automatic bone orientation
+* Rename object and animation in outliner
+* In Rokoko section, choose [new anim] as source and [existing anim] as target (or whatever), click “Build bone list” and then “Retarget animation”
+* Open NLA editor, push down (press weird little button) for retargetted animation
+* Mute (uncheck) [new anim]
+* Delete original [new anim] animation from outliner
+* To export, select all anime in NLA editor (and have them checked), choose GLTF and Selected Objects 
+* Double click on export, make new inherited scene
+* Select animation player, make sure both imported 
+
+If Rokoko plugin complains about bone names, that means they might be wrong like this:
+
+![image](https://github.com/user-attachments/assets/46fd6144-56d1-4567-bb94-fb8feff03903)
+
+To fix that you have to select the right side box and click the correct name that comes up in the dropdown, NOT type it in
+
+Originally I retargetted all animations to the Walking animation, so let's keep doing that.
+
+If extra unneeded animations remain when you import, you can delete using [this](https://www.katsbits.com/codex/orphan-data/)method 
