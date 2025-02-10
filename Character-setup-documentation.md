@@ -13,9 +13,10 @@ Materials and textures are named as follows:
 
 ![image](https://github.com/user-attachments/assets/2cbafc53-34bc-421a-8856-b054d8824e7e)
 
-Materials are set up with Transparency set to Alpha, and Albedo using the texture loaded in from the Textures folder above.
+* Materials are set up with Transparency set to Alpha, and Albedo using the texture loaded in from the Textures folder above.
+* Textures are 128 square, and are created in Blender in Texture Paint mode (set to "Erase Alpha" to erase alpha, and to "Add Alpha" to add it in) or really any 2D software.
 
-Textures are 128 square, and are created in Blender or really any 2D software.
+
 
 ***
 
