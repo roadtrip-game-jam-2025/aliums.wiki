@@ -47,7 +47,7 @@ Hair is a child of `HeadBoneAttachment3D` (which is a `BoneAttachment3D` node), 
 4. Adjust positioning in the "*_Positioned" scene (not in the `Character.tscn`), checking back and forth between `Character.tscn` and `Name_Positioned.tscn` as needed. Once positioning is where you want, save and get rid of your test hair
 
 
-# Top
+# Top and Bottoms
 ### Blender
 
 Each outfit piece will be named Outfit*_Top or Outfit*_Bottom, i.e. OutfitB_Top etc.
@@ -66,20 +66,34 @@ The Outfit Top and Bottom pieces will have Blendshapes/Shape keys set up - Base 
 
 ![shapekeys-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/9f1950d2-ecb9-47c9-b39c-0d4e9952d003)
 
-(Carrie notes: Needs refining; needs to match exactly at waist)   
+(Carrie notes: Needs refining; needs to match exactly at waist)
+
+After you create an outfit in T-pose like the above, you need to skin it to match the skeleton we're using. First, I recommend combining the top and bottom pieces together into one mesh, and also welding/merging vertices along areas of intersection (edges of clothes to skin)    
+
+To skin a mesh, import it into `Character_Animations_Retargetted_Skinned.blend`; select the mesh(es) you are wanting to skin, then shift select the top of the Armature, then go Object > Parent > With Automatic Weights.
+
+(Carrie note: Can I use the same skin/limbs from the base mesh, already weight painted and skinned?)
 
 ### Godot
 
-***
+There might be a better way to import into Godot, but I found the skinning only worked when I imported the entire armature + meshes + poses, then checked the "Skip import" checkbox for the animation player like this:
 
-# Bottom
-### Blender
-### Godot
+![image](https://github.com/user-attachments/assets/a11c6800-ff9a-4bc7-899e-bbee533ecfe4)
+
+To set up the meshes separately, I checked "Enabled" under "Save to File" and save each mesh as its correct name in its correct location in Godot:
+
+![image](https://github.com/user-attachments/assets/099738d0-d21c-4c54-9a96-4cf3b40b3dd5)
+
 
 ***
 
 # Shoes
 ### Blender
-### Godot
+Similar to hair, but left and right shoes are exported separately because...
 
-***
+### Godot
+In Godot they're parented to `RightFootBoneAttachment3D` and `LeftFootBoneAttachment3D` like hair!
+Make sure you drag them into the scene to test this out without having these bones selected, or else they'll get fucky
+
+![image](https://github.com/user-attachments/assets/46a88bcf-6a9b-453e-82c9-782d5ee94da7)
+
