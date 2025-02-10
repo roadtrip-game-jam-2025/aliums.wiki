@@ -1,5 +1,8 @@
 # Face
-todo
+### Blender
+### Godot
+
+***
 
 # Hair
 
@@ -27,10 +30,19 @@ Hair is a child of `HeadBoneAttachment3D` (which is a `BoneAttachment3D` node), 
 
 
 # Top
-todo
+### Blender
+### Godot
+
+***
 
 # Bottom
-todo
+### Blender
+### Godot
+
+***
 
 # Shoes
-todo
+### Blender
+### Godot
+
+***
