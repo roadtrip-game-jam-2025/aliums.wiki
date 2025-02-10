@@ -49,6 +49,13 @@ Hair is a child of `HeadBoneAttachment3D` (which is a `BoneAttachment3D` node), 
 
 # Top
 ### Blender
+
+Outfits and characters are created in T-pose like this:
+
+![image](https://github.com/user-attachments/assets/f3db5e02-adc8-49f1-8036-278347f4ab6a)
+
+Instead of using UV mapped textures, we're using  because they're simpler to do and can be quickly iterated on. To paint in vertex colors,  
+
 ### Godot
 
 ***
