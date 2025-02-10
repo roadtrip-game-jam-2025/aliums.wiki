@@ -3,7 +3,7 @@ todo
 
 # Hair
 
-## Blender
+### Blender
 In Blender, Hair is set to (0, 0, 0) like so.
 
 ![image](https://github.com/user-attachments/assets/8d6b4ed7-46bc-4477-a63f-b9b230722192)
