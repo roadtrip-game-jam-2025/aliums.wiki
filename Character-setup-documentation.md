@@ -50,11 +50,23 @@ Hair is a child of `HeadBoneAttachment3D` (which is a `BoneAttachment3D` node), 
 # Top
 ### Blender
 
+Each outfit piece will be named Outfit*_Top or Outfit*_Bottom, i.e. OutfitB_Top etc.
+
 Outfits and characters are created in T-pose like this:
 
 ![image](https://github.com/user-attachments/assets/f3db5e02-adc8-49f1-8036-278347f4ab6a)
 
-Instead of using UV mapped textures, we're using  because they're simpler to do and can be quickly iterated on. To paint in vertex colors,  
+Instead of using UV mapped textures, we're using [vertex colors](https://docs.blender.org/manual/en/2.81/sculpt_paint/vertex_paint/editing.html) because they're simpler to do and can be quickly iterated on.
+
+If the vertex colors don't want to combine nicely in separate meshes and get messed up, check the Color Attributes tab and make sure there's just one called Attributes; if there's more, get rid of them before combining.
+
+![image](https://github.com/user-attachments/assets/7f0fda11-6be8-4929-b1fe-6797a7366b79)
+
+The Outfit Top and Bottom pieces will have Blendshapes/Shape keys set up - Base is called `Basis`, and `LargerCharacterSize `increases the character's size something like this:
+
+![shapekeys-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/9f1950d2-ecb9-47c9-b39c-0d4e9952d003)
+
+(Carrie notes: Needs refining; needs to match exactly at waist)   
 
 ### Godot
 
