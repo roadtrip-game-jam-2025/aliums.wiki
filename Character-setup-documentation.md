@@ -76,6 +76,8 @@ To skin a mesh, import it into `Character_Animations_Retargetted_Skinned.blend`;
 
 ### Godot
 
+2/10: To add new meshes to  the current code, add to CharacterPieces
+
 There might be a better way to import into Godot, but I found the skinning only worked when I imported the entire armature + meshes + poses, then checked the "Skip import" checkbox for the animation player like this:
 
 ![image](https://github.com/user-attachments/assets/a11c6800-ff9a-4bc7-899e-bbee533ecfe4)
