@@ -70,9 +70,15 @@ The Outfit Top and Bottom pieces will have Blendshapes/Shape keys set up - Base 
 
 After you create an outfit in T-pose like the above, you need to skin it to match the skeleton we're using. First, I recommend combining the top and bottom pieces together into one mesh, and also welding/merging vertices along areas of intersection (edges of clothes to skin)    
 
-To skin a mesh, import it into `Character_Animations_Retargetted_Skinned.blend`; select the mesh(es) you are wanting to skin, then shift select the top of the Armature, then go Object > Parent > With Automatic Weights.
+To skin a mesh, import it into `Character_Animations_Retargetted_Skinned.blend`; select the mesh(es) you are wanting to skin, then shift select the top of the Armature, then go Object > Parent > With Automatic Weights and fix that up.
 
-(Carrie note: Can I use the same skin/limbs from the base mesh, already weight painted and skinned?)
+(Carrie note: Can I use the same skin/limbs from the base mesh, already weight painted and skinned?
+Carrie 2 note: Yes! Just parent without automatic weights; it's weird though)
+
+To export, you have to also export the armature for the skinning to work. Just have it + the outfits you want to export visible and choose "Visible Objects" under "Include"
+
+![image](https://github.com/user-attachments/assets/61839c82-9261-4528-a478-ce7385eb48b4)
+
 
 ### Godot
 
